@@ -32,6 +32,12 @@
       "relation": "manyToOne",
       "target": "api::category.category",
       "inversedBy": "products"
+    },
+    "description": {
+      "type": "text"
+    },
+    "isBestSeller": {
+      "type": "boolean"
     }
   }
 }
